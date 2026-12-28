@@ -1,0 +1,40 @@
+# Ambiente virtual Python
+.venv/
+venv/
+
+# Arquivos temporários Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Credenciais e variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Banco de dados
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Dados locais
+data/raw/
+data/processed/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Testes automatizados
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Qualidade de código
+.ruff_cache/
+
+# Logs
+*.log
+
+# Sistema operacional
+.DS_Store
