@@ -1082,20 +1082,20 @@ facilitar o aprendizado, a implementação e a documentação.
 
 ### Fase 03 — Estrutura do projeto
 
-- [ ] Criar pasta src.
-- [ ] Criar pasta data.
-- [ ] Criar pasta raw.
-- [ ] Criar pasta processed.
-- [ ] Criar pasta samples.
-- [ ] Criar pasta database.
-- [ ] Criar pasta notebooks.
-- [ ] Criar pasta prompts.
-- [ ] Criar pasta tests.
-- [ ] Criar arquivo app.py.
-- [ ] Criar arquivo __init__.py.
-- [ ] Criar arquivo .env.example.
-- [ ] Documentar estrutura.
-- [ ] Realizar commit.
+- [x] Criar pasta src.
+- [x] Criar pasta data.
+- [x] Criar pasta raw.
+- [x] Criar pasta processed.
+- [x] Criar pasta samples.
+- [x] Criar pasta database.
+- [x] Criar pasta notebooks.
+- [x] Criar pasta prompts.
+- [x] Criar pasta tests.
+- [x] Criar arquivo app.py.
+- [x] Criar arquivo __init__.py.
+- [x] Criar arquivo .env.example.
+- [x] Documentar estrutura.
+- [x] Realizar commit.
 
 ### Fase 04 — Dependências
 
