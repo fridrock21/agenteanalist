@@ -636,19 +636,13 @@ python -m pip freeze > requirements.txt
 
 ### 12.8 Instalar ferramentas de desenvolvimento
 
+Para reproduzir o ambiente completo, utilize o arquivo versionado:
+
 ```bash
-python -m pip install pytest ruff jupyter
+python -m pip install -r requirements-dev.txt
 ```
 
-O arquivo requirements-dev.txt deverá incluir as
-dependências de desenvolvimento.
-
-```text
--r requirements.txt
-pytest
-ruff
-jupyter
-```
+O arquivo referencia requirements.txt e inclui as dependências de desenvolvimento com versões fixadas. Veja [a documentação da Fase 04](docs/04-dependencias.md) para detalhes e resultados.
 
 ### 12.9 Reinstalar dependências em outro ambiente
 
@@ -1099,24 +1093,26 @@ facilitar o aprendizado, a implementação e a documentação.
 
 ### Fase 04 — Dependências
 
-- [ ] Instalar Pandas.
-- [ ] Instalar NumPy.
-- [ ] Instalar OpenPyXL.
-- [ ] Instalar SQLAlchemy.
-- [ ] Instalar Plotly.
-- [ ] Instalar Streamlit.
-- [ ] Instalar LangChain.
-- [ ] Instalar integração Gemini.
-- [ ] Instalar Python Dotenv.
-- [ ] Instalar Pydantic.
-- [ ] Gerar requirements.txt.
-- [ ] Instalar Pytest.
-- [ ] Instalar Ruff.
-- [ ] Instalar Jupyter.
-- [ ] Criar requirements-dev.txt.
-- [ ] Verificar dependências.
-- [ ] Documentar instalação.
-- [ ] Realizar commit.
+- [x] Instalar Pandas.
+- [x] Instalar NumPy.
+- [x] Instalar OpenPyXL.
+- [x] Instalar SQLAlchemy.
+- [x] Instalar Plotly.
+- [x] Instalar Streamlit.
+- [x] Instalar LangChain.
+- [x] Instalar integração Gemini.
+- [x] Instalar Python Dotenv.
+- [x] Instalar Pydantic.
+- [x] Gerar requirements.txt.
+- [x] Instalar Pytest.
+- [x] Instalar Ruff.
+- [x] Instalar Jupyter.
+- [x] Criar requirements-dev.txt.
+- [x] Verificar dependências.
+- [x] Documentar instalação.
+- [x] Realizar commit.
+
+**Validação:** 13 testes aprovados, Ruff sem erros e pip check sem conflitos. Consulte [Fase 04 — Dependências](docs/04-dependencias.md).
 
 ### Fase 05 — Importação de dados
 

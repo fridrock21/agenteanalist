@@ -1,10 +1,10 @@
 from src.config import (
-    PROJECT_NAME,
-    VERSION,
     AUTHOR,
     BASE_DIR,
     DATA_DIR,
     DATABASE_PATH,
+    PROJECT_NAME,
+    VERSION,
 )
 
 
