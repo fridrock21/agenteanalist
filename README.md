@@ -1116,23 +1116,25 @@ facilitar o aprendizado, a implementação e a documentação.
 
 ### Fase 05 — Importação de dados
 
-- [ ] Criar arquivo CSV de exemplo.
-- [ ] Criar ingestion.py.
-- [ ] Importar Pandas.
-- [ ] Definir caminho do arquivo.
-- [ ] Ler arquivo CSV.
-- [ ] Criar DataFrame.
-- [ ] Visualizar primeiras linhas.
-- [ ] Visualizar últimas linhas.
-- [ ] Verificar quantidade de registros.
-- [ ] Verificar quantidade de colunas.
-- [ ] Identificar nomes das colunas.
-- [ ] Identificar tipos de dados.
-- [ ] Implementar leitura de Excel.
-- [ ] Tratar erros de leitura.
-- [ ] Validar arquivos recebidos.
-- [ ] Documentar importação.
-- [ ] Realizar commit.
+- [x] Criar arquivo CSV de exemplo.
+- [x] Criar ingestion.py.
+- [x] Importar Pandas.
+- [x] Definir caminho do arquivo.
+- [x] Ler arquivo CSV.
+- [x] Criar DataFrame.
+- [x] Visualizar primeiras linhas.
+- [x] Visualizar últimas linhas.
+- [x] Verificar quantidade de registros.
+- [x] Verificar quantidade de colunas.
+- [x] Identificar nomes das colunas.
+- [x] Identificar tipos de dados.
+- [x] Implementar leitura de Excel.
+- [x] Tratar erros de leitura.
+- [x] Validar arquivos recebidos.
+- [x] Documentar importação.
+- [x] Realizar commit.
+
+**Validação:** 15 testes de ingestão aprovados (28 no total), Ruff sem erros. Veja [a documentação de importação](docs/03-ingestao.md).
 
 ### Fase 06 — Tratamento de dados
 
